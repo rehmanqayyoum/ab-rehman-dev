@@ -22,6 +22,7 @@ const MyProjects = ({ projects }) => {
                             <img
                                 src={project.image}
                                 alt={project.title}
+                                loading="lazy"
                                 className="w-full h-56 group-hover:scale-105 transition-transform"
                             />
                             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
